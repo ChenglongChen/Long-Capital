@@ -1,3 +1,5 @@
+
+
 # Long-Capital: Quant Trading with Microsoft [Qlib](https://github.com/microsoft/qlib)
 
 ## Performance
@@ -8,4 +10,4 @@
 
 ## Dependency
 - My fork of [Qlib](https://github.com/microsoft/qlib): https://github.com/ChenglongChen/qlib
-- You can get crowd source data from [investment_data](https://github.com/chenditc/investment_data)
+- You can get crowd source data from [investment_data](https://github.com/chenditc/investment_data) using `bash scripts/download_crowd_source_qlib_data.sh`
